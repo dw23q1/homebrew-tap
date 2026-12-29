@@ -3,7 +3,7 @@ class Backtrace < Formula
   homepage "https://github.com/dw23q1/backtrace"
   url "https://github.com/dw23q1/backtrace.git",
       tag:      "v2.1",
-      revision: "b915145153603c19690843c0d7a2c8ea30d4400c"
+      revision: "2c6b724e3a995c27b89ef062eed9dd4e2ac2a318"
   license "MIT"
   head "https://github.com/dw23q1/backtrace.git", branch: "main"
 
