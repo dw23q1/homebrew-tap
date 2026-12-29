@@ -2,8 +2,8 @@ class Backtrace < Formula
   desc "Find files and conversations from Claude Code, Codex, OpenCode and Hermes"
   homepage "https://github.com/dw23q1/backtrace"
   url "https://github.com/dw23q1/backtrace.git",
-      tag:      "v2.3",
-      revision: "71da3308c2d46cc4c361789ca0f4ce71d5659010"
+      tag:      "v2.3.1",
+      revision: "2843b83cf81ea8c7908e4d5cab145b596d56d29d"
   license "MIT"
   head "https://github.com/dw23q1/backtrace.git", branch: "main"
 
